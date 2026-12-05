@@ -5,7 +5,7 @@ Writes a single late-for-work excuse (1-120 characters) to /output/entry.txt,
 where the make.fun gate and judge read it.
 
 The excuse: a sat-nav mix-up sends the speaker to a stranger's wedding
-instead of the office, and politeness keeps them there through the vows.
+instead of the office, and leaving before the vows felt rude.
 It names the lateness, lands its twist on an absurd escalation, sounds like
 something said straight-faced at the office door, and stays far away from
 the traffic jam / alarm clock / flat tyre routine.
@@ -15,8 +15,8 @@ import os
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry I'm late \u2014 my sat-nav took me to a stranger's wedding, "
-    "and I stayed for the vows out of politeness."
+    "Sorry I'm late \u2014 my sat-nav sent me to a stranger's wedding, "
+    "and leaving before the vows felt rude."
 )
 
 
